@@ -2,7 +2,7 @@
 
 Бесплатная публичная игра для подходящих аккаунтов Roblox 16+. Один игрок несёт груз, другой отвлекает Sentinel. Пятая батарея открывает выбор между передачей записи Миры и питанием убежища. Для записи достаточно одного напарника. Эмбарго нет.
 
-**Материалы для автора.** [Игра и атрибуция автора](https://www.roblox.com/join/ctykn) · [9 секунд геймплея](https://youtube.com/shorts/0kzOtm_4vSI) · [Обе даты](https://bloxstack.app/playtests/r6pycf-blackout-freight-bring-a-crewmate-for-the-five-battery-run-n)
+**Материалы для автора.** [Игра и атрибуция автора](https://www.roblox.com/join/ctykn) · [9 секунд геймплея](https://youtube.com/shorts/0kzOtm_4vSI) · [Декабрьские смены](https://bloxstack.app/playtests/r6pycf-blackout-freight-bring-a-partner-for-the-drone-chase-dec-12)
 
 ## Кому подходит игра
 
@@ -20,6 +20,8 @@
 | [Lsrbug](https://www.youtube.com/watch?v=DvxLBBG4bzk) | Кооперативное Roblox-прохождение с интересом к сюжетной развязке | Резерв более крупных авторов |
 | [GoGoblino](https://www.youtube.com/watch?v=qGxqVH1C22s) | Дуэт в Pressure. Предложить маршрут до двух разных концовок | Резерв более крупных авторов |
 | [Korono](https://www.youtube.com/watch?v=PcCrCTb83es) | Подборки сюжетных Roblox-хорроров | Резерв более крупных авторов |
+
+9 декабря отправлена бесплатная заявка [Hidden Gems Hub](https://hiddengemshub.com/get-featured/) с приглашением на декабрьские смены и ссылкой Freight Test D. Письмо подтверждено в отправленных. Решение о включении в подборку принимает редакция.
 
 ## Предложение для автора ночных хорроров
 
